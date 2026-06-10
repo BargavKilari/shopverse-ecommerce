@@ -1,0 +1,58 @@
+.products-page {}
+
+.products-header {
+  background: var(--bg-2); border-bottom: 1px solid var(--border); padding: 32px 0;
+}
+.products-header-inner {
+  max-width: 1200px; margin: 0 auto; padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+}
+
+.search-form { display: flex; gap: 0; }
+.search-input {
+  width: 280px; border-radius: var(--radius-sm) 0 0 var(--radius-sm) !important;
+  border-right: none !important;
+}
+.search-btn {
+  padding: 10px 16px; background: var(--accent); color: white;
+  border: none; border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  cursor: pointer; transition: var(--transition); display: flex; align-items: center;
+}
+.search-btn:hover { background: var(--accent-hover); }
+
+.products-layout {
+  max-width: 1200px; margin: 0 auto; padding: 32px 24px;
+  display: grid; grid-template-columns: 220px 1fr; gap: 32px;
+}
+
+.filters-sidebar {}
+
+.filter-section { margin-bottom: 32px; }
+.filter-section h3 {
+  font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px;
+  color: var(--text-muted); margin-bottom: 12px;
+}
+
+.filter-option {
+  display: block; width: 100%; text-align: left; padding: 8px 12px;
+  border-radius: var(--radius-sm); font-size: 14px; color: var(--text-muted);
+  background: transparent; border: none; cursor: pointer; transition: var(--transition);
+  font-family: inherit; margin-bottom: 2px;
+}
+.filter-option:hover { background: var(--bg-3); color: var(--text); }
+.filter-option.active { background: var(--accent-light); color: var(--accent); font-weight: 500; }
+
+.products-main {}
+
+.pagination {
+  display: flex; align-items: center; justify-content: center; gap: 16px;
+  margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--border);
+}
+.page-info { font-size: 14px; color: var(--text-muted); }
+
+@media (max-width: 768px) {
+  .products-layout { grid-template-columns: 1fr; }
+  .filters-sidebar { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 8px; }
+  .filter-section { min-width: 160px; margin-bottom: 0; }
+  .search-input { width: 200px; }
+}
